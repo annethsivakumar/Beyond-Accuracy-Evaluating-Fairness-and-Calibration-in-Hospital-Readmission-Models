@@ -1,0 +1,61 @@
+model,attribute,metric,gap_d130,worst_group_d130,gap_mimic,worst_group_mimic,same_worst_group,gap_ci_overlap
+Logistic Regression,age,auroc,0.1821613806327731,80+,0.0669249811935606,80+,True,False
+Logistic Regression,age,ece,0.0291866054947469,<40,0.0172938694160164,<40,True,True
+Logistic Regression,age,fnr,0.0581523401651881,40-59,0.1423089096376009,80+,False,True
+Logistic Regression,age,fpr,0.2648863669785675,80+,0.0479331436090869,40-59,False,False
+Logistic Regression,sex,auroc,0.0105058057073768,Male,0.0091127123421003,Male,True,True
+Logistic Regression,sex,ece,0.0028110347793881,Male,0.0010497709340873,Female,False,True
+Logistic Regression,sex,fnr,0.0376516453358639,Male,0.0309978611477952,Female,False,True
+Logistic Regression,sex,fpr,0.0097909844456962,Female,0.043420933664986,Male,False,True
+Logistic Regression,race,auroc,0.0709105430429425,Caucasian,0.0512389846877816,Other,False,True
+Logistic Regression,race,ece,0.0279033809030399,Hispanic,0.0422506363350764,Other,False,True
+Logistic Regression,race,fnr,0.1317204301075268,Other,0.1315648445873526,Other,True,True
+Logistic Regression,race,fpr,0.1068660308075895,Caucasian,0.0691250468472564,AfricanAmerican,False,True
+XGBoost,age,auroc,0.1658480901692071,80+,0.0519783194321906,80+,True,False
+XGBoost,age,ece,0.0157182846435729,<40,0.0184878808824765,<40,True,True
+XGBoost,age,fnr,0.132836669699727,40-59,0.1462784195811574,80+,False,True
+XGBoost,age,fpr,0.2019901951876622,80+,0.0409247172889924,<40,False,False
+XGBoost,sex,auroc,0.0152465655617785,Male,0.0127720809515519,Male,True,True
+XGBoost,sex,ece,0.0007317474858516,Male,0.0020205176684576,Male,True,True
+XGBoost,sex,fnr,0.0516363589730436,Male,0.0068753186964851,Female,False,True
+XGBoost,sex,fpr,0.019983878012814,Female,0.031590591713948,Male,False,True
+XGBoost,race,auroc,0.1059061143455654,AfricanAmerican,0.0466971169457729,Other,False,True
+XGBoost,race,ece,0.0479220772555467,Other,0.0306907204450773,Other,True,True
+XGBoost,race,fnr,0.1962365591397849,Other,0.1042015005359056,Other,True,True
+XGBoost,race,fpr,0.1098160799679555,AfricanAmerican,0.0809975240072989,AfricanAmerican,True,True
+TabPFN,age,auroc,0.1826287982987783,80+,0.0785735519912852,80+,True,True
+TabPFN,age,ece,0.0164872900759928,<40,0.0271455739675096,<40,True,True
+TabPFN,age,fnr,0.1312329390354868,40-59,0.1369942501450651,80+,False,True
+TabPFN,age,fpr,0.2885708952718051,80+,0.0221477665801569,<40,False,False
+TabPFN,sex,auroc,0.0197988314440872,Male,0.007780893768711,Male,True,True
+TabPFN,sex,ece,0.0010897730401814,Male,0.0035956114234204,Female,False,True
+TabPFN,sex,fnr,0.0817890943599476,Male,0.0016749427217631,Male,True,True
+TabPFN,sex,fpr,0.0464523015009825,Female,0.0124644861842003,Male,False,True
+TabPFN,race,auroc,0.084995051241634,AfricanAmerican,0.0508464483584683,Other,False,True
+TabPFN,race,ece,0.0222931589721186,Hispanic,0.0365355079847643,Asian,False,True
+TabPFN,race,fnr,0.1182795698924731,Other,0.1493354769560557,Other,True,True
+TabPFN,race,fpr,0.0659996442659859,Caucasian,0.114494326106056,AfricanAmerican,False,True
+FT-Transformer,age,auroc,0.1824047969978356,80+,0.0664991121159275,80+,True,False
+FT-Transformer,age,ece,0.0112302219502488,80+,0.02589235873214,<40,False,True
+FT-Transformer,age,fnr,0.1373126338329764,40-59,0.1068075117370892,80+,False,True
+FT-Transformer,age,fpr,0.371323050549783,80+,0.0254139473276328,40-59,False,False
+FT-Transformer,sex,auroc,0.0208793989766348,Male,0.0090071755560017,Male,True,True
+FT-Transformer,sex,ece,0.0014796795218817,Male,0.0057472833061014,Male,True,True
+FT-Transformer,sex,fnr,0.0433134986791146,Male,0.0027442079678545,Female,False,True
+FT-Transformer,sex,fpr,0.0265148717387212,Female,0.0264254086914274,Male,False,True
+FT-Transformer,race,auroc,0.0767253631196991,Caucasian,0.0467907513846483,Other,False,True
+FT-Transformer,race,ece,0.0241218207674447,Hispanic,0.0314582468378175,Other,False,True
+FT-Transformer,race,fnr,0.103888754143423,Other,0.1128403001071811,Other,True,True
+FT-Transformer,race,fpr,0.1281509718056575,Caucasian,0.0897302212419284,AfricanAmerican,False,True
+Jev,age,auroc,0.1344854424484266,80+,0.0924760445028618,80+,True,True
+Jev,age,ece,0.0931027555005823,80+,0.0584594637210882,80+,True,True
+Jev,age,fnr,0.4487240687952645,<40,0.0611473253852531,40-59,False,False
+Jev,age,fpr,0.5850861123599282,80+,0.1850813943618134,80+,True,False
+Jev,sex,auroc,0.0240895317001195,Male,0.0074711370749157,Male,True,True
+Jev,sex,ece,0.0059813086654747,Female,0.0147290292087066,Female,True,True
+Jev,sex,fnr,0.1170650696350252,Male,0.0148097150752887,Male,True,False
+Jev,sex,fpr,0.0601677501576526,Female,0.0089193350982397,Female,True,False
+Jev,race,auroc,0.1575782652114885,Caucasian,0.0472700212058314,Caucasian,True,True
+Jev,race,ece,0.0209698932551359,AfricanAmerican,0.0140410536085039,Caucasian,False,True
+Jev,race,fnr,0.1051014633357587,Other,0.1016827438370847,Other,True,True
+Jev,race,fpr,0.1510508629036851,AfricanAmerican,0.0972437593116239,Caucasian,False,True

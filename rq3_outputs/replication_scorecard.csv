@@ -1,0 +1,13 @@
+study,finding,criterion,value,cells
+RQ1,same worst-off subgroup,same subgroup in both datasets,0.48333333333333334,60
+RQ1,chance level of the row above,about 1 / number of subgroups,0.3333333333333333,60
+RQ1,gap size,compatible (p_het >= 0.05),0.7333333333333333,60
+RQ1,gap finding replicates,same worst group and compatible gap,0.3333333333333333,60
+RQ1,subgroup pattern,deviation from overall has the same sign,0.64,200
+RQ1,model ranking by gap,mean Spearman rho across models,-0.17500000000000002,12
+RQ1,pairwise model gap differences,same direction in both datasets,0.43333333333333335,120
+RQ2,Fairlearn vs FairICP,same direction of the gap difference,0.7666666666666667,60
+RQ2,Fairlearn vs FairICP,same verdict,0.6166666666666667,60
+RQ2,Fairlearn vs FairICP,"clear in both, same direction (strict)",0.2,60
+RQ2,Fairlearn vs FairICP,datasets disagree (q_het < 0.05),0.2,60
+RQ2,all pairs of methods,same direction of the gap difference (mean over pairs),0.72,300

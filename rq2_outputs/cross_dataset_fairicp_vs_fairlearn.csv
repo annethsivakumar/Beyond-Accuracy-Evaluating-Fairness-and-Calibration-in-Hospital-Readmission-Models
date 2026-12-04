@@ -1,0 +1,61 @@
+model,attribute,metric,diff_d130,verdict_d130,diff_mimic,verdict_mimic,same_sign,same_verdict
+Logistic Regression,age,auroc,0.0708944369629622,no clear difference,0.0097978125946592,no clear difference,True,True
+Logistic Regression,age,ece,-0.022708089409396,FairICP wider,-0.0215875271695262,no clear difference,True,False
+Logistic Regression,age,fnr,-0.2045869917864898,FairICP wider,-0.0790317839967245,no clear difference,True,False
+Logistic Regression,age,fpr,-0.2475811192951675,FairICP wider,-0.1607430267512101,FairICP wider,True,True
+Logistic Regression,sex,auroc,-0.0063343426700933,no clear difference,0.0052361667298524,no clear difference,False,True
+Logistic Regression,sex,ece,-0.0015311254739112,no clear difference,-0.0075405493370505,no clear difference,True,True
+Logistic Regression,sex,fnr,-0.3256763699270655,FairICP wider,-0.0458774702240573,no clear difference,True,False
+Logistic Regression,sex,fpr,-0.3441093657714714,FairICP wider,-0.0406701534444705,no clear difference,True,False
+Logistic Regression,race,auroc,0.0369301548396725,no clear difference,-0.0447128485743794,no clear difference,False,True
+Logistic Regression,race,ece,-0.0472739747739377,FairICP wider,-0.0038008211556973,no clear difference,True,False
+Logistic Regression,race,fnr,-0.1390360983102919,no clear difference,-0.1596073153022028,FairICP wider,True,False
+Logistic Regression,race,fpr,-0.3368397640634579,FairICP wider,-0.0177744656978756,no clear difference,True,False
+XGBoost,age,auroc,0.0488216791712036,no clear difference,-0.0200660084577942,no clear difference,False,True
+XGBoost,age,ece,-0.0173788130513103,FairICP wider,-0.0154167632740262,no clear difference,True,False
+XGBoost,age,fnr,-0.2979438837108256,FairICP wider,-0.1466992720813695,FairICP wider,True,True
+XGBoost,age,fpr,-0.2212683221361056,FairICP wider,-0.1294502738386362,FairICP wider,True,True
+XGBoost,sex,auroc,-0.0046097544755462,no clear difference,-0.0016112577341886,no clear difference,True,True
+XGBoost,sex,ece,-0.0021061033123358,no clear difference,-0.0051653818354329,no clear difference,True,True
+XGBoost,sex,fnr,0.0108339137849634,no clear difference,-0.0835567541740487,FairICP wider,False,False
+XGBoost,sex,fpr,0.0008359438971906,no clear difference,-0.062412491837222,FairICP wider,False,False
+XGBoost,race,auroc,-0.0941691593247385,no clear difference,-0.0767156260701147,no clear difference,True,True
+XGBoost,race,ece,-0.0012480921729633,no clear difference,-0.0248463823004571,no clear difference,True,True
+XGBoost,race,fnr,-0.2423706191793711,no clear difference,-0.2299849176968095,FairICP wider,True,False
+XGBoost,race,fpr,-0.0203664705100211,no clear difference,-0.0822074607274126,no clear difference,True,True
+TabPFN,age,auroc,0.0156144987917784,no clear difference,-0.002736387429139,no clear difference,False,True
+TabPFN,age,ece,-0.0400381221018555,FairICP wider,-0.0327713060690979,no clear difference,True,False
+TabPFN,age,fnr,-0.4659523243035021,FairICP wider,-0.128736155222476,FairICP wider,True,True
+TabPFN,age,fpr,-0.3835558475982653,FairICP wider,-0.2608374835298331,FairICP wider,True,True
+TabPFN,sex,auroc,-0.0079617766481361,no clear difference,-0.0148624771620403,no clear difference,True,True
+TabPFN,sex,ece,-0.0065520119271534,no clear difference,-0.0006434070256019,no clear difference,True,True
+TabPFN,sex,fnr,0.0290541849339441,no clear difference,-0.1161306446105827,FairICP wider,False,False
+TabPFN,sex,fpr,-0.0760378744281389,FairICP wider,-0.081974737583827,FairICP wider,True,True
+TabPFN,race,auroc,-0.0269862734446085,no clear difference,-0.0974048556790505,no clear difference,True,True
+TabPFN,race,ece,-0.0065336213797632,no clear difference,-0.0224299081296394,FairICP wider,True,False
+TabPFN,race,fnr,0.0953576176188967,no clear difference,-0.3176022817676386,FairICP wider,False,False
+TabPFN,race,fpr,-0.2743002612684746,FairICP wider,-0.5973206976586649,FairICP wider,True,True
+FT-Transformer,age,auroc,-0.0235031799721472,no clear difference,0.0205847440138154,no clear difference,False,True
+FT-Transformer,age,ece,-0.0062276635699954,no clear difference,0.0003789603271536,no clear difference,False,True
+FT-Transformer,age,fnr,-0.2600698099286758,FairICP wider,-0.0433250390862186,no clear difference,True,False
+FT-Transformer,age,fpr,-0.6732910925582982,FairICP wider,-0.1067504912263235,FairICP wider,True,True
+FT-Transformer,sex,auroc,-0.0264783687014259,no clear difference,-0.0002641512013945,no clear difference,True,True
+FT-Transformer,sex,ece,0.0014302843555753,no clear difference,0.0017191017836238,no clear difference,True,True
+FT-Transformer,sex,fnr,-0.0500761391793958,FairICP wider,-0.0794733968503909,FairICP wider,True,True
+FT-Transformer,sex,fpr,-0.0608716736996183,FairICP wider,-0.0347829728148429,no clear difference,True,False
+FT-Transformer,race,auroc,-0.0015005574917685,no clear difference,-0.0451463407129668,no clear difference,True,True
+FT-Transformer,race,ece,0.0047854506456547,no clear difference,-0.0258999545010658,FairICP wider,False,False
+FT-Transformer,race,fnr,-0.2232674921110188,FairICP wider,-0.0148268787364223,no clear difference,True,False
+FT-Transformer,race,fpr,-0.2642532437319767,FairICP wider,-0.0158832193409589,no clear difference,True,False
+Jev,age,auroc,-0.0304931259670543,no clear difference,-0.0137128776390889,no clear difference,True,True
+Jev,age,ece,-0.0154256493966118,no clear difference,0.0191618833445281,no clear difference,False,True
+Jev,age,fnr,-0.1882357987662654,FairICP wider,0.000469795536134,no clear difference,False,False
+Jev,age,fpr,-0.1413759171933134,FairICP wider,-0.1596809839094766,FairICP wider,True,True
+Jev,sex,auroc,0.0129265360957381,no clear difference,0.0039548973413882,no clear difference,True,True
+Jev,sex,ece,0.004245541977049,no clear difference,0.008041541157197,no clear difference,True,True
+Jev,sex,fnr,-0.2428205211127941,FairICP wider,-0.0862953269135951,no clear difference,True,False
+Jev,sex,fpr,-0.2155812658353707,FairICP wider,-0.1571528024196623,FairICP wider,True,True
+Jev,race,auroc,-0.0217571449233454,no clear difference,0.0080491295547588,no clear difference,False,True
+Jev,race,ece,-0.0040560196156305,no clear difference,-0.03661041634352,no clear difference,True,True
+Jev,race,fnr,-0.2002524257539576,FairICP wider,-0.1882956129892699,no clear difference,True,False
+Jev,race,fpr,-0.1187325570747207,FairICP wider,-0.0613666100309789,FairICP wider,True,True
